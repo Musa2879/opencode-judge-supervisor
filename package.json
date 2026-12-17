@@ -1,0 +1,17 @@
+{
+  "name": "opencode-plugin-judge-supervisor",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": ["index.ts"],
+  "dependencies": {
+    "@opencode/plugin": "2.0.12"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "5.9.3"
+  }
+}

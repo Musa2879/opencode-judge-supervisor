@@ -1,0 +1,8 @@
+{
+  "$schema": "https://opencode.ai",
+  "snapshot": false,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+  "plugins": [
+    "file://<HOME>/.config/opencode/plugins/judge-supervisor"
+  ]
+}
